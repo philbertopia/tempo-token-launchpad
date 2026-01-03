@@ -1,10 +1,10 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { createToken, getNextTokenId, calculateTokenAddress, type TokenCreationParams } from '@/lib/tip20-factory';
+import { createToken, getNextTokenId, calculateTokenAddress } from '@/lib/tip20-factory';
 import { getAvailableQuoteTokens } from '@/lib/tip20';
 import { saveTokenCreation } from '@/lib/storage';
-import type { CreatedToken } from '@/types/token';
+import type { CreatedToken, TokenCreationParams } from '@/types/token';
 import TokenPreview from './TokenPreview';
 import StatusMessage from './StatusMessage';
 import TokenMinting from './TokenMinting';
